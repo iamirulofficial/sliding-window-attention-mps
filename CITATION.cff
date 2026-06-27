@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this reproduction, please cite the original paper below."
+title: "sliding-window-attention-mps: Reference Sliding Window Attention reproduced from scratch, runnable on Apple Silicon"
+authors:
+  - family-names: Islam
+    given-names: Amirul
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/iamirulofficial/sliding-window-attention-mps"
+references:
+  - type: article
+    title: "Unlimited OCR Works"
+    authors:
+      - family-names: Yin
+        given-names: Youyang
+    year: 2026
+    url: "https://arxiv.org/abs/2606.23050"
+    notes: "The original paper that introduces R-SWA."

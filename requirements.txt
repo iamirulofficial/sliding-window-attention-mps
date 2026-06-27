@@ -1,0 +1,10 @@
+# Pinned for reproducibility — Python 3.13.1, macOS arm64 (Apple Silicon)
+# Install into the shared `techblogs` pyenv env:  pip install -r requirements.txt
+torch==2.12.1
+transformers==5.12.1
+numpy==2.5.0
+pandas==3.0.3
+matplotlib==3.11.0
+scipy==1.18.0
+accelerate==1.14.0
+safetensors==0.8.0

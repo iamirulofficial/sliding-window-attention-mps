@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Regenerated experiment outputs (figures live in assets/ for the README)
+results/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
